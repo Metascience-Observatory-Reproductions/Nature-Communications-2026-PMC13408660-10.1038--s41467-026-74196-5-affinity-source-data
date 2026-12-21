@@ -1,0 +1,17 @@
+panel,model,structure,file_columns,n_file_rows,file_value_rows_1_500,file_value_rows_1_400,plotted_value,plotted_minus_file,plotted_over_file,bar_x_pt,marker_y_pt,highest_dot_value,file_max_absolute_error,highest_dot_over_file_max
+3c MAE,Ours (E-CloudBind),Experimental,ECloudbind_true,500,1.2839,1.2839,1.4446,+0.1607,1.125,215.05,284.76,3.683,3.286,1.121
+3c Pearson,Ours (E-CloudBind),Experimental,ECloudbind_true,500,0.6411,0.6411,0.6616,+0.0205,1.032,317.76,232.48,,,
+3c MAE,Ours (E-CloudBind),AlphaFold,ECloudbind_alpha,500,1.3263,1.3263,1.4851,+0.1588,1.120,221.68,284.16,4.459,3.987,1.118
+3c Pearson,Ours (E-CloudBind),AlphaFold,ECloudbind_alpha,500,0.6367,0.6367,0.6536,+0.0169,1.027,325.65,233.37,,,
+3c MAE,DMFF,Experimental,dmff_true,500,1.3017,1.3017,1.4669,+0.1652,1.127,238.47,284.43,5.300,4.757,1.114
+3c Pearson,DMFF,Experimental,dmff_true,500,0.6042,0.6042,0.6002,-0.0040,0.993,341.18,239.31,,,
+3c MAE,DMFF,AlphaFold,dmff_pre,500,1.4885,1.4852,1.6886,+0.2001,1.134,245.32,281.14,5.640,5.056,1.116
+3c Pearson,DMFF,AlphaFold,dmff_pre,500,0.5110,0.5106,0.4405,-0.0705,0.862,348.95,257.08,,,
+3c MAE,PSICHIC,Experimental,psichic_true,500,1.3377,1.3377,1.5215,+0.1838,1.137,261.44,283.62,5.381,4.833,1.113
+3c Pearson,PSICHIC,Experimental,psichic_true,500,0.5588,0.5588,0.5244,-0.0344,0.938,364.58,247.75,,,
+3c MAE,PSICHIC,AlphaFold,psichic_pre,500,1.4027,1.3925,1.5862,+0.1834,1.131,268.43,282.66,5.705,5.121,1.114
+3c Pearson,PSICHIC,AlphaFold,psichic_pre,500,0.4806,0.4775,0.3900,-0.0906,0.812,372.55,262.70,,,
+3c MAE,SIGN,Experimental,sign_true,500,1.3089,1.3113,1.4669,+0.1580,1.121,284.34,284.43,4.653,4.175,1.115
+3c Pearson,SIGN,Experimental,sign_true,500,0.6370,0.6336,0.6546,+0.0176,1.028,388.13,233.26,,,
+3c MAE,SIGN,AlphaFold,sign_pre,500,1.4730,1.4730,1.6643,+0.1913,1.130,291.33,281.50,5.866,5.264,1.115
+3c Pearson,SIGN,AlphaFold,sign_pre,500,0.5307,0.5307,0.4739,-0.0568,0.893,395.88,253.37,,,

@@ -1,0 +1,5 @@
+numpy
+matplotlib
+pymupdf
+openpyxl
+pandas
