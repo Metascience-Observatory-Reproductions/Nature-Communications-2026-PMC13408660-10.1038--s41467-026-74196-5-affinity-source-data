@@ -5,7 +5,7 @@
 - The Fig. 3c source data list 500 protein-ligand pairs, each with a binding-affinity label (`Y`), a model prediction (`Y_hat`) and an absolute error for four models on experimental and AlphaFold2 structures. In rows 401-500, all 800 label cells (eight `*_Y` columns × 100 rows) are reproduced exactly by NumPy's `np.random.default_rng(42).standard_normal`.
 - The recipe is `round(mean + sd * z, 4)`, where `mean` and `sd` are `np.mean` and `np.std` of the same column's rows 1-400. One generator draws the eight columns one after another (draws 0-799).
 - The paper presents these rows as per-complex results behind Fig. 3c ("Source data are provided with this paper"). It says nothing about simulated or added rows.
-- The bar values in the source data's `Average.xlsx`, and the AlphaFold-minus-experimental differences printed in Fig. 3c and in the Results text, all match statistics computed from all 500 rows, including the 100 reproduced ones. In rows 401-500 the predictions lie on two parallel straight lines against the reproduced labels. The MAE of rows 401-500 equals the MAE of rows 1-400 to four decimals in 4 of 8 columns.
+- The bar values in the source data's `Average.xlsx`, and the AlphaFold-minus-experimental differences printed in Fig. 3c and in the Results text, all match statistics computed from all 500 rows, including the 100 reproduced ones. In rows 401-500, in 7 of 8 columns the predictions lie on two (`sign_pre`: three) parallel straight lines against the reproduced labels; `ECloudbind_alpha_Y_hat` shows no such structure. The MAE of rows 401-500 equals the MAE of rows 1-400 to four decimals in 4 of 8 columns.
 
 ## Paper
 
